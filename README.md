@@ -28,10 +28,10 @@ Then set your `MULLE_CRAFT_SDKS` to include "musl", like
 
 mulle-objc-list needs shared library support, which the musl libc won't
 support (not how its built currently). So in effect the tools to update the
-MulleObjCLoader files aren't installed and won't be used.
+MulleObjCDeps files aren't installed and won't be used.
 
 * Use `mulle-sde tool add mulle-objc-list` and friends to your project, which are
 compiled with glibc or some shared library support. You need a working **mulle-objc-list** in your `PATH` for this fix.
-* Manually update the `MulleObjCLoader+...` loader files for changed dependencies
+* Manually update the `MulleObjCDeps+...` loader files for changed dependencies
 * Occasionally build your project with glibc to refresh those files
 
